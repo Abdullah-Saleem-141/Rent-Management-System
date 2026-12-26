@@ -2,6 +2,10 @@
 
 A web-based rent management application built with Node.js and Express.
 
+![Interface preview: rent](docs/screenshots/rent-preview.webp)
+
+*Rent dashboard rendered from the project template with sample totals.*
+
 ## Tech Stack
 
 - **Backend:** Node.js, Express 5
